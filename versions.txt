@@ -1,0 +1,27 @@
+# 环境快照 2026-12-08 12:46:06
+## 系统
+Ubuntu 22.04.5 LTS
+## 内核
+6.18.58.1-microsoft-standard-WSL2
+## GPU
+NVIDIA GeForce RTX 3070 Laptop GPU, 560.81, 8192 MiB
+## conda
+conda 26.9.4
+## python
+Python 3.10.22
+## 关键包
+numpy==2.2.6
+nvidia-cublas-cu12==12.1.3.1
+nvidia-cuda-cupti-cu12==12.1.105
+nvidia-cuda-nvrtc-cu12==12.1.105
+nvidia-cuda-runtime-cu12==12.1.105
+nvidia-cudnn-cu12==9.1.0.70
+nvidia-cufft-cu12==11.0.2.54
+nvidia-curand-cu12==10.3.2.106
+nvidia-cusolver-cu12==11.4.5.107
+nvidia-cusparse-cu12==12.1.0.106
+nvidia-nccl-cu12==2.21.5
+nvidia-nvjitlink-cu12==12.9.86
+nvidia-nvtx-cu12==12.1.105
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
